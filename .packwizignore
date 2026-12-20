@@ -1,0 +1,6 @@
+# Files in pack/ that must not be part of the pack
+.DS_Store
+**/.DS_Store
+.gitignore
+.gitattributes
+README.md
