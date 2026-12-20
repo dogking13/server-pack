@@ -1,4 +1,4 @@
-# Server Season pack
+# Server pack
 
 The packwiz mod list for our Minecraft server. Minecraft 1.21.1, NeoForge 21.1.268.
 
