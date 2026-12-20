@@ -5,6 +5,16 @@ file = "config/sprezfarview-server.json"
 hash = "38b440c84609a8720a12f1c33f8595dc175d12d3d964d5dab4acb710b260ba59"
 
 [[files]]
+file = "mods/iris.pw.toml"
+hash = "b11b108db94486152457fef8ae05699963324e3132e03211f160928857c8a338"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "fd7473a15dd771e7a7f53159840799afffc62dda2abc4ee95d7ee0cbeac569b2"
+metafile = true
+
+[[files]]
 file = "mods/sprezs-far-view.pw.toml"
 hash = "0341033525ffe3aa1966736c9960a404113b6424072ea0cd0eaee7f48550d3ff"
 metafile = true
@@ -12,4 +22,9 @@ metafile = true
 [[files]]
 file = "mods/sprezs-realistic-terrain-generator.pw.toml"
 hash = "9c0fb8dc742deb4946b854ff1d2ec76f4170888828058c3e09258ce734713fbb"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-unbound.pw.toml"
+hash = "9367acc0c715d432bc3b99329cddf1f576046b4787679e5c9fcad99614585c5c"
 metafile = true
