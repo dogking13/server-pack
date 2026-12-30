@@ -1,5 +1,6 @@
 # Server pack
 
-The packwiz mod list for our Minecraft server. Minecraft 1.21.1, NeoForge 21.1.268.
+The modpack for our Minecraft server, updated automatically. Don't edit it here.
 
-Pack link: https://dogking13.github.io/server-pack/pack.toml
+- `live/pack.toml`: what players use
+- `test/pack.toml`: for trying changes first

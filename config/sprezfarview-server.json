@@ -1,7 +1,0 @@
-{
-  "stream": true,
-  "threads": 0,
-  "bytesPerSecond": 4000000,
-  "memoryMegabytes": 256,
-  "diskMegabytes": 8192
-}
