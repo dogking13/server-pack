@@ -6,6 +6,11 @@ hash = "97b081b248aa6b5da77afed2108a7b8ca3753efd59b66bfbc0396a911fe53a1f"
 metafile = true
 
 [[files]]
+file = "mods/chunky-offline.pw.toml"
+hash = "986f28c111e5ecf1a77054203ddcc6642d269561827cab3968c811672a7ce53c"
+metafile = true
+
+[[files]]
 file = "mods/distanthorizons.pw.toml"
 hash = "3491403454c1f58ccb5473420e2dbfa1064d6ff993ca8d36e69364feb4e5b7a6"
 metafile = true
@@ -21,11 +26,6 @@ hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
 metafile = true
 
 [[files]]
-file = "mods/lithosphere.pw.toml"
-hash = "c9adcced65576df9accdf6063e225edb7c4cf59ab70fc6af2b062cea1371d8b2"
-metafile = true
-
-[[files]]
 file = "mods/lithostitched.pw.toml"
 hash = "c0611d8448bc043f372a008a435e14aa238ba8fca52fd1d79634424576ea9e12"
 metafile = true
@@ -38,6 +38,11 @@ metafile = true
 [[files]]
 file = "mods/streams-reflowing.pw.toml"
 hash = "ab6ebaed549f989a32875e4df853b5380dc6cfa00128047e4fea3924f775110e"
+metafile = true
+
+[[files]]
+file = "mods/tectonic.pw.toml"
+hash = "dd46fad79cf33a00123be0a74c73581da72cd98503ef23822a624a08f4b10ff2"
 metafile = true
 
 [[files]]
