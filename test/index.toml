@@ -12,7 +12,7 @@ metafile = true
 
 [[files]]
 file = "mods/distant-horizons-seedgen.pw.toml"
-hash = "7b684fef82d0e9ef75e3b9daa46ec19b9ba94be8c462769b256089b345b88e81"
+hash = "b9788c7248ce8898cfdfc489cc994619dd545fdd9ee72fc5a610c638b579e354"
 metafile = true
 
 [[files]]

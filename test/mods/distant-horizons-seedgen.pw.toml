@@ -1,6 +1,6 @@
 name = "Distant Horizons SeedGen"
 filename = "Distant Horizons SeedGen 0.9.1 for 1.21.1 NeoForge.jar"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/iUGLCJTI/versions/2DrfEi0d/Distant%20Horizons%20SeedGen%200.9.1%20for%201.21.1%20NeoForge.jar"
