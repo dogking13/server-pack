@@ -1,0 +1,13 @@
+name = "Turbo for Distant Horizons"
+filename = "dhturbo-neoforge-1.21.1-1.7.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hPK04GEA/versions/tivvNhoG/dhturbo-neoforge-1.21.1-1.7.3.jar"
+hash-format = "sha512"
+hash = "415eb9bf25476f35c6e148ccd0dd01ba3fb16fd0ef9981cbad353a11b2d295f205de07c9de236a384076f2fdbda3c3f63b6a5e30a528b4d5c57fb61b2489701b"
+
+[update]
+[update.modrinth]
+mod-id = "hPK04GEA"
+version = "tivvNhoG"

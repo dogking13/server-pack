@@ -6,11 +6,6 @@ hash = "97b081b248aa6b5da77afed2108a7b8ca3753efd59b66bfbc0396a911fe53a1f"
 metafile = true
 
 [[files]]
-file = "mods/distant-horizons-seedgen.pw.toml"
-hash = "b9788c7248ce8898cfdfc489cc994619dd545fdd9ee72fc5a610c638b579e354"
-metafile = true
-
-[[files]]
 file = "mods/distanthorizons.pw.toml"
 hash = "3491403454c1f58ccb5473420e2dbfa1064d6ff993ca8d36e69364feb4e5b7a6"
 metafile = true
@@ -48,6 +43,11 @@ metafile = true
 [[files]]
 file = "mods/terrablender.pw.toml"
 hash = "15962183bec2468058c70e87aa32e902a08489b0f86741088cdc9aa958ba4931"
+metafile = true
+
+[[files]]
+file = "mods/turbo-for-distant-horizons.pw.toml"
+hash = "06d5cac0e5d356a4176bdf47d0a4259cbf24fa017bad9fcf4b7c322e7e2ec89e"
 metafile = true
 
 [[files]]
