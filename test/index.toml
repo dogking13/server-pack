@@ -1,11 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "mods/c2me-neoforge.pw.toml"
-hash = "97c1ad521ac48aaf6c07a54339dc94ba400df670ec5d98f3d81d14bd728586e4"
-metafile = true
-
-[[files]]
 file = "mods/distant-horizons-seedgen.pw.toml"
 hash = "b9788c7248ce8898cfdfc489cc994619dd545fdd9ee72fc5a610c638b579e354"
 metafile = true
